@@ -2,10 +2,10 @@
   "name": "practica13012026",
   "version": "1.0.0",
   "description": "",
-  "main": "parametrosenelcuerpo.js",
+  "main": "middleware.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node parametrosenelcuerpo.js"
+    "start": "node middleware.js"
   },
   "keywords": [],
   "author": "",
